@@ -1,0 +1,8 @@
+CAREERPILOT AI — FINAL PACKAGE
+1. Extract the ZIP completely. Open the inner CareerPilotAI folder.
+2. Double-click RUN_WINDOWS.bat. It reuses the previously installed submission environment if available; otherwise it creates one and installs dependencies (internet needed once).
+3. Browser opens at localhost:8501. Keep terminal open. Ctrl+C stops it.
+4. Test with Python, SQL, HTML, CSS, Machine Learning, Data Structures; Software Engineer; 30 days; 2 hours/day. Expect 37.5%, 3 matched, 5 missing.
+5. Open Roadmap, then Progress & adaptation. Mark Git complete and adapt. Download report.
+6. Optional AI: only on cool, adequately ventilated hardware with Ollama and qwen3:4b installed. Check Agent activity to verify success. Default mode is rule-based.
+7. Read SUBMISSION.md and DEMO_SCRIPT.md. Submit this source ZIP or upload the inner folder contents to GitHub as required. Do not upload venv, model weights or private resumes.
